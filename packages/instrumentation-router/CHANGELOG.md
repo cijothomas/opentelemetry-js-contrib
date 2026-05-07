@@ -1,6 +1,13 @@
 <!-- markdownlint-disable MD007 MD034 -->
 # Changelog
 
+## [0.61.1](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-router-v0.61.0...instrumentation-router-v0.61.1) (2026-05-07)
+
+
+### Bug Fixes
+
+* **instrumentation-router:** fix MaxListenersExceededWarning ([#3495](https://github.com/open-telemetry/opentelemetry-js-contrib/issues/3495)) ([9a0bf88](https://github.com/open-telemetry/opentelemetry-js-contrib/commit/9a0bf882bfdf3087a0cb71f6b2f407da6a7d9d0a))
+
 ## [0.61.0](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-router-v0.60.0...instrumentation-router-v0.61.0) (2026-05-06)
 
 

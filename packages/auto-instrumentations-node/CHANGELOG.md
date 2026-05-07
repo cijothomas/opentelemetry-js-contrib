@@ -1,6 +1,16 @@
 <!-- markdownlint-disable MD007 MD034 -->
 # Changelog
 
+## [0.75.1](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/auto-instrumentations-node-v0.75.0...auto-instrumentations-node-v0.75.1) (2026-05-07)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @opentelemetry/instrumentation-router bumped from ^0.61.0 to ^0.61.1
+    * @opentelemetry/instrumentation-runtime-node bumped from ^0.30.0 to ^0.31.0
+
 ## [0.75.0](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/auto-instrumentations-node-v0.74.0...auto-instrumentations-node-v0.75.0) (2026-05-06)
 
 

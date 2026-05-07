@@ -1,6 +1,13 @@
 <!-- markdownlint-disable MD007 MD034 -->
 # Changelog
 
+## [0.31.0](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-runtime-node-v0.30.0...instrumentation-runtime-node-v0.31.0) (2026-05-07)
+
+
+### Features
+
+* **instrumentation-runtime-node:** emit logs for uncaught exceptions ([#3379](https://github.com/open-telemetry/opentelemetry-js-contrib/issues/3379)) ([248ebf0](https://github.com/open-telemetry/opentelemetry-js-contrib/commit/248ebf07ddd9a54b4b64db98bf8f8f65a5c00d64))
+
 ## [0.30.0](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-runtime-node-v0.29.0...instrumentation-runtime-node-v0.30.0) (2026-05-06)
 
 
